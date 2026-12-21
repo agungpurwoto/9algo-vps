@@ -1,0 +1,651 @@
+{
+ "sync_version": "1.11",
+ "vps_time": "2026-12-22 00:44:21",
+ "utc": "2026-12-21 17:44:21",
+ "data_dir": "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\10CE948A1DFC9A8C27E56E827008EBD4",
+ "allow_deploy": true,
+ "last_compile": {
+  "id": "10algo-1.14-1",
+  "target": "10algo",
+  "time": "2026-11-20 21:11:11",
+  "test_compile": {
+   "ok": true,
+   "result": "Result: 0 errors, 0 warnings, 8455 ms elapsed, cpu='X64 Regular'",
+   "errors": [],
+   "warnings": [],
+   "log": [
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo_ci\\10algo.mq5 : information: compiling C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo_ci\\10algo.mq5",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo_ci\\10algo.mq5 : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Object.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Object.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\StdLibErr.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\OrderInfo.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\HistoryOrderInfo.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\PositionInfo.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\DealInfo.mqh",
+    ": information: generating code",
+    ": information: generating code 3%",
+    ": information: generating code 6%",
+    ": information: generating code 9%",
+    ": information: generating code 12%",
+    ": information: generating code 15%",
+    ": information: generating code 18%",
+    ": information: generating code 21%",
+    ": information: generating code 24%",
+    ": information: generating code 27%",
+    ": information: generating code 30%",
+    ": information: generating code 33%",
+    ": information: generating code 36%",
+    ": information: generating code 39%",
+    ": information: generating code 42%",
+    ": information: generating code 45%",
+    ": information: generating code 48%",
+    ": information: generating code 51%",
+    ": information: generating code 54%",
+    ": information: generating code 57%",
+    ": information: generating code 60%",
+    ": information: generating code 63%",
+    ": information: generating code 66%",
+    ": information: generating code 69%",
+    ": information: generating code 72%",
+    ": information: generating code 75%",
+    ": information: generating code 78%",
+    ": information: generating code 81%",
+    ": information: generating code 84%",
+    ": information: generating code 87%",
+    ": information: generating code 90%",
+    ": information: generating code 93%",
+    ": information: generating code 95%",
+    ": information: generating code 100%",
+    ": information: code generated",
+    "Result: 0 errors, 0 warnings, 8455 ms elapsed, cpu='X64 Regular'"
+   ]
+  },
+  "deployed": true,
+  "backup": "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo_ci\\backup_20261120_211111_10algo.mq5",
+  "live_compile": {
+   "ok": true,
+   "result": "Result: 0 errors, 0 warnings, 7661 ms elapsed, cpu='X64 Regular'",
+   "errors": [],
+   "warnings": [],
+   "log": [
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo.mq5 : information: compiling C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo.mq5",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Experts\\10algo.mq5 : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Object.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Object.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\StdLibErr.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\OrderInfo.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\HistoryOrderInfo.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\PositionInfo.mqh",
+    "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\Trade.mqh : information: including C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156\\MQL5\\Include\\Trade\\DealInfo.mqh",
+    ": information: generating code",
+    ": information: generating code 3%",
+    ": information: generating code 6%",
+    ": information: generating code 9%",
+    ": information: generating code 12%",
+    ": information: generating code 15%",
+    ": information: generating code 18%",
+    ": information: generating code 21%",
+    ": information: generating code 24%",
+    ": information: generating code 27%",
+    ": information: generating code 30%",
+    ": information: generating code 33%",
+    ": information: generating code 36%",
+    ": information: generating code 39%",
+    ": information: generating code 42%",
+    ": information: generating code 45%",
+    ": information: generating code 48%",
+    ": information: generating code 51%",
+    ": information: generating code 54%",
+    ": information: generating code 57%",
+    ": information: generating code 60%",
+    ": information: generating code 63%",
+    ": information: generating code 66%",
+    ": information: generating code 69%",
+    ": information: generating code 72%",
+    ": information: generating code 75%",
+    ": information: generating code 78%",
+    ": information: generating code 81%",
+    ": information: generating code 84%",
+    ": information: generating code 87%",
+    ": information: generating code 90%",
+    ": information: generating code 93%",
+    ": information: generating code 95%",
+    ": information: generating code 100%",
+    ": information: code generated",
+    "Result: 0 errors, 0 warnings, 7661 ms elapsed, cpu='X64 Regular'"
+   ]
+  },
+  "result": "DIPASANG - EA di chart reload otomatis [10algo]"
+ },
+ "tester": {
+  "running": null,
+  "logs": null,
+  "results": [],
+  "login": "login tersimpan terminal live",
+  "dir": "C:\\9algo_tester\\mt5"
+ },
+ "ea": {
+  "version": "#property version     \"2.91\"",
+  "source_mtime": "Wed Nov 18 10:11:04 2026",
+  "ex5_mtime": "Wed Nov 18 10:11:37 2026"
+ },
+ "experts_log": [],
+ "journal": [],
+ "ea_state": {
+  "state_26804145_NAS100.json": {
+   "age_sec": 18,
+   "data": {
+    "ea": "9algo by Singularity",
+    "symbol": "NAS100",
+    "market": "Nasdaq-100",
+    "updated": "2026.12.21 19:44:02",
+    "status": "LIVE  -  Nasdaq-100",
+    "blocked_reason": "",
+    "account": {
+     "login": 26804145,
+     "currency": "USD",
+     "initial": 2500.0,
+     "balance": 2491.13,
+     "equity": 2491.13,
+     "hwm": 2743.5
+    },
+    "limits": {
+     "daily_limit": 125.51,
+     "daily_used": 19.02,
+     "daily_ea_stop": 100.41,
+     "maxloss_limit": 250.0,
+     "maxloss_floor": 2250.0,
+     "maxloss_ea_stop": 2300.0,
+     "open_risk": 0.0,
+     "open_risk_cap": 87.5
+    },
+    "targets": {
+     "profit_goal": 250.0,
+     "profit_now": -8.87,
+     "profitable_days": 9,
+     "profitable_days_min": 3,
+     "days_since_trade": 0,
+     "inactivity_days": 30,
+     "consistency_best_pct": 0.0,
+     "consistency_today_pct": 0.0,
+     "consistency_max_pct": 40.0
+    },
+    "stats": {
+     "net": -2.19,
+     "gross_profit": 662.71,
+     "gross_loss": -664.9,
+     "pf": 1.0,
+     "trades": 86,
+     "wins": 40,
+     "win_rate": 46.5,
+     "best": 53.69,
+     "worst": -31.64,
+     "expectancy": -0.03,
+     "today_closed": -18.98
+    },
+    "news": {
+     "filter": true,
+     "available": true,
+     "blocked": false,
+     "now": "",
+     "next": ""
+    },
+    "firm_tag": "fivepercentonlineltd",
+    "challenge": {
+     "phase": "CHALLENGE",
+     "phase_source": "default: dianggap CHALLENGE (akun funded? klik tombol fase)",
+     "day": 52,
+     "target_days": 45,
+     "role": "Steady (auto)",
+     "risk_mult": 4.27,
+     "auto_scale": 4.27,
+     "p_pass": 0.0,
+     "p_bust": 0.0,
+     "daily_ret_base": -2e-05,
+     "daily_sd_base": 0.00794,
+     "progress_floor": 0.0,
+     "spread_avg": 197.6
+    },
+    "regime": {
+     "filter": false,
+     "p_trend": 0.5,
+     "text": ""
+    },
+    "strategies": [
+     {
+      "name": "Noise-NQ",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.15,
+      "magic": 12101,
+      "positions": 0,
+      "orders": 0,
+      "state": "sig ok",
+      "why": "sinyal noise siap"
+     }
+    ]
+   }
+  },
+  "state_26804145_USDJPY.json": {
+   "age_sec": 15,
+   "data": {
+    "ea": "9algo by Singularity",
+    "symbol": "USDJPY",
+    "market": "USDJPY",
+    "updated": "2026.12.21 19:44:05",
+    "status": "LIVE  -  USDJPY",
+    "blocked_reason": "",
+    "account": {
+     "login": 26804145,
+     "currency": "USD",
+     "initial": 2500.0,
+     "balance": 2491.13,
+     "equity": 2491.13,
+     "hwm": 2743.27
+    },
+    "limits": {
+     "daily_limit": 125.51,
+     "daily_used": 19.02,
+     "daily_ea_stop": 100.41,
+     "maxloss_limit": 250.0,
+     "maxloss_floor": 2250.0,
+     "maxloss_ea_stop": 2300.0,
+     "open_risk": 0.0,
+     "open_risk_cap": 87.5
+    },
+    "targets": {
+     "profit_goal": 250.0,
+     "profit_now": -8.87,
+     "profitable_days": 9,
+     "profitable_days_min": 3,
+     "days_since_trade": 0,
+     "inactivity_days": 30,
+     "consistency_best_pct": 0.0,
+     "consistency_today_pct": 0.0,
+     "consistency_max_pct": 40.0
+    },
+    "stats": {
+     "net": -2.19,
+     "gross_profit": 662.71,
+     "gross_loss": -664.9,
+     "pf": 1.0,
+     "trades": 86,
+     "wins": 40,
+     "win_rate": 46.5,
+     "best": 53.69,
+     "worst": -31.64,
+     "expectancy": -0.03,
+     "today_closed": -18.98
+    },
+    "news": {
+     "filter": true,
+     "available": true,
+     "blocked": false,
+     "now": "",
+     "next": ""
+    },
+    "firm_tag": "fivepercentonlineltd",
+    "challenge": {
+     "phase": "CHALLENGE",
+     "phase_source": "default: dianggap CHALLENGE (akun funded? klik tombol fase)",
+     "day": 52,
+     "target_days": 45,
+     "role": "Steady (auto)",
+     "risk_mult": 4.27,
+     "auto_scale": 4.27,
+     "p_pass": 0.0,
+     "p_bust": 0.0,
+     "daily_ret_base": -2e-05,
+     "daily_sd_base": 0.00794,
+     "progress_floor": 0.0,
+     "spread_avg": 47.7
+    },
+    "regime": {
+     "filter": false,
+     "p_trend": 0.5,
+     "text": ""
+    },
+    "strategies": [
+     {
+      "name": "Tokyo-JPY",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.23,
+      "magic": 8101,
+      "positions": 0,
+      "orders": 0,
+      "state": "",
+      "why": "Tokyo move 0.21 ADR < 0.4"
+     },
+     {
+      "name": "Narrow-JPY",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.26,
+      "magic": 9201,
+      "positions": 0,
+      "orders": 0,
+      "state": "",
+      "why": "range kemarin 1.39 ADR, bukan hari sempit (<0.6)"
+     }
+    ]
+   }
+  },
+  "state_26804145_XAGUSD.json": {
+   "age_sec": 18,
+   "data": {
+    "ea": "9algo by Singularity",
+    "symbol": "XAGUSD",
+    "market": "XAGUSD (silver)",
+    "updated": "2026.12.21 19:44:03",
+    "status": "LIVE  -  XAGUSD (silver)",
+    "blocked_reason": "",
+    "account": {
+     "login": 26804145,
+     "currency": "USD",
+     "initial": 2500.0,
+     "balance": 2491.13,
+     "equity": 2491.13,
+     "hwm": 2743.5
+    },
+    "limits": {
+     "daily_limit": 125.51,
+     "daily_used": 19.02,
+     "daily_ea_stop": 100.41,
+     "maxloss_limit": 250.0,
+     "maxloss_floor": 2250.0,
+     "maxloss_ea_stop": 2300.0,
+     "open_risk": 0.0,
+     "open_risk_cap": 87.5
+    },
+    "targets": {
+     "profit_goal": 250.0,
+     "profit_now": -8.87,
+     "profitable_days": 9,
+     "profitable_days_min": 3,
+     "days_since_trade": 0,
+     "inactivity_days": 30,
+     "consistency_best_pct": 0.0,
+     "consistency_today_pct": 0.0,
+     "consistency_max_pct": 40.0
+    },
+    "stats": {
+     "net": -2.19,
+     "gross_profit": 662.71,
+     "gross_loss": -664.9,
+     "pf": 1.0,
+     "trades": 86,
+     "wins": 40,
+     "win_rate": 46.5,
+     "best": 53.69,
+     "worst": -31.64,
+     "expectancy": -0.03,
+     "today_closed": -18.98
+    },
+    "news": {
+     "filter": true,
+     "available": true,
+     "blocked": false,
+     "now": "",
+     "next": ""
+    },
+    "firm_tag": "fivepercentonlineltd",
+    "challenge": {
+     "phase": "CHALLENGE",
+     "phase_source": "default: dianggap CHALLENGE (akun funded? klik tombol fase)",
+     "day": 52,
+     "target_days": 45,
+     "role": "Steady (auto)",
+     "risk_mult": 4.27,
+     "auto_scale": 4.27,
+     "p_pass": 0.0,
+     "p_bust": 0.0,
+     "daily_ret_base": -2e-05,
+     "daily_sd_base": 0.00794,
+     "progress_floor": 0.0,
+     "spread_avg": 57.1
+    },
+    "regime": {
+     "filter": false,
+     "p_trend": 0.5,
+     "text": ""
+    },
+    "strategies": [
+     {
+      "name": "BigDay-AG",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.32,
+      "magic": 18201,
+      "positions": 0,
+      "orders": 0,
+      "state": "",
+      "why": "range kemarin 0.56 ADR, bukan big day (>=1.5)"
+     }
+    ]
+   }
+  },
+  "state_26804145_XAUUSD.json": {
+   "age_sec": 18,
+   "data": {
+    "ea": "9algo by Singularity",
+    "symbol": "XAUUSD",
+    "market": "XAUUSD (gold)",
+    "updated": "2026.12.21 19:44:03",
+    "status": "LIVE  -  XAUUSD (gold)",
+    "blocked_reason": "",
+    "account": {
+     "login": 26804145,
+     "currency": "USD",
+     "initial": 2500.0,
+     "balance": 2491.13,
+     "equity": 2491.13,
+     "hwm": 2743.5
+    },
+    "limits": {
+     "daily_limit": 125.51,
+     "daily_used": 19.02,
+     "daily_ea_stop": 100.41,
+     "maxloss_limit": 250.0,
+     "maxloss_floor": 2250.0,
+     "maxloss_ea_stop": 2300.0,
+     "open_risk": 0.0,
+     "open_risk_cap": 87.5
+    },
+    "targets": {
+     "profit_goal": 250.0,
+     "profit_now": -8.87,
+     "profitable_days": 9,
+     "profitable_days_min": 3,
+     "days_since_trade": 0,
+     "inactivity_days": 30,
+     "consistency_best_pct": 0.0,
+     "consistency_today_pct": 0.0,
+     "consistency_max_pct": 40.0
+    },
+    "stats": {
+     "net": -2.19,
+     "gross_profit": 662.71,
+     "gross_loss": -664.9,
+     "pf": 1.0,
+     "trades": 86,
+     "wins": 40,
+     "win_rate": 46.5,
+     "best": 53.69,
+     "worst": -31.64,
+     "expectancy": -0.03,
+     "today_closed": -18.98
+    },
+    "news": {
+     "filter": true,
+     "available": true,
+     "blocked": false,
+     "now": "",
+     "next": ""
+    },
+    "firm_tag": "fivepercentonlineltd",
+    "challenge": {
+     "phase": "CHALLENGE",
+     "phase_source": "default: dianggap CHALLENGE (akun funded? klik tombol fase)",
+     "day": 52,
+     "target_days": 45,
+     "role": "Steady (auto)",
+     "risk_mult": 4.27,
+     "auto_scale": 4.27,
+     "p_pass": 0.0,
+     "p_bust": 0.0,
+     "daily_ret_base": -2e-05,
+     "daily_sd_base": 0.00794,
+     "progress_floor": 0.0,
+     "spread_avg": 52.0
+    },
+    "regime": {
+     "filter": false,
+     "p_trend": 0.5,
+     "text": ""
+    },
+    "strategies": [
+     {
+      "name": "Noise-AU",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.18,
+      "magic": 12201,
+      "positions": 0,
+      "orders": 0,
+      "state": "sig ok",
+      "why": "sinyal noise siap"
+     },
+     {
+      "name": "Narrow-AU",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.32,
+      "magic": 9101,
+      "positions": 0,
+      "orders": 0,
+      "state": "",
+      "why": "range kemarin 0.84 ADR, bukan hari sempit (<0.6)"
+     },
+     {
+      "name": "Week-AU",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.2,
+      "magic": 15101,
+      "positions": 0,
+      "orders": 0,
+      "state": "armed",
+      "why": "menunggu breakout H 3747.83 L 3613.12"
+     },
+     {
+      "name": "Round-AU",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.27,
+      "magic": 17101,
+      "positions": 0,
+      "orders": 1,
+      "state": "armed",
+      "why": "menunggu level 3704.70 / 3645.30"
+     },
+     {
+      "name": "BigDay-AU",
+      "on": true,
+      "paused": false,
+      "risk_pct": 0.18,
+      "magic": 18101,
+      "positions": 0,
+      "orders": 0,
+      "state": "",
+      "why": "range kemarin 0.84 ADR, bukan big day (>=1.5)"
+     }
+    ]
+   }
+  },
+  "state_36947981_10algo_XAUUSD.pc.json": {
+   "age_sec": 21,
+   "data": {
+    "ea": "10algo",
+    "version": "1.14",
+    "algo": "A10 London Auction v1.23",
+    "symbol": "XAUUSD.pc",
+    "login": 36947981,
+    "server": "VantageMarkets-Live 21",
+    "time": "2026.12.21 19:44:00",
+    "status": "SIAP",
+    "paused": false,
+    "fatal": "",
+    "day_note": "AKTIF",
+    "guard_note": "",
+    "tz": "server = UTC+2.0 (New York +7.0 jam; 1 pembukaan sesi minggu ini; cocok dengan jam komputer)",
+    "prepared": true,
+    "active": true,
+    "layers": 0,
+    "lots": 0.01,
+    "risk_per_u": 2.0,
+    "term_maxbars": 100000000,
+    "m1_bars": 100095,
+    "m1_first": "2026.09.09",
+    "hist_first_terminal": "2025.06.20",
+    "hist_first_server": "2022.05.16",
+    "lonjakan_u": 3.0,
+    "sl_u": 1.5,
+    "rezim_hari": 40,
+    "rezim_sum": 24.932,
+    "shadow_n": 71,
+    "shadow_last": "20261221:1.239",
+    "pre80": 0.12,
+    "skip_a": false,
+    "skip_c": false,
+    "switch": -0.3313,
+    "switch_n": 120,
+    "u": 4.2497,
+    "cost": 0.16,
+    "commission": 0.06,
+    "positions": 0,
+    "floating": 0.0,
+    "balance": 0.42,
+    "equity": 0.42,
+    "leverage": 500,
+    "margin_used": 0.0,
+    "margin_call_lvl": 50.0,
+    "stopout_lvl": 20.0,
+    "bid": 3623.85,
+    "margin_10_layers": 72.48,
+    "pl_today": 0.0,
+    "pl_week": 0.0,
+    "pl_month": -2714.52,
+    "pl_total": -2511.58,
+    "days": 11,
+    "win_days": 5,
+    "deals_fmt": "time,type,entry,vol,price,profit,comm,swap,reason,pos,comment",
+    "deals": []
+   }
+  }
+ },
+ "memory": {
+  "total_mb": 2047,
+  "free_mb": 700,
+  "load_pct": 65
+ },
+ "duka": {
+  "running": null,
+  "last": {
+   "id": "duka-xau-2010",
+   "symbol": "XAUUSD",
+   "done": "2026-11-23 02:10:42",
+   "ok_days": 3163,
+   "fail_days": 1994
+  }
+ },
+ "terminal_10algo": {
+  "install": "C:\\Program Files\\Vantage Markets MT5 Terminal",
+  "installed": true,
+  "data_dir": "C:\\Users\\Administrator\\AppData\\Roaming\\MetaQuotes\\Terminal\\725B72F25E46C780EF59F57016D58156",
+  "ea_version": "#property version   \"1.14\"",
+  "ex5_mtime": "Fri Nov 20 21:11:20 2026",
+  "experts_log": [],
+  "journal": [],
+  "maxbars": "100000000"
+ }
+}
